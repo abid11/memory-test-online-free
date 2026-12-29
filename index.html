@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Test — Test Your Short-Term Memory Online Free</title>
+    <meta
+      name="description"
+      content="Take a free memory test online. Measure number, sequence, word, visual pattern, and card matching memory with percentile estimates, daily challenges, and progress charts."
+    />
+    <meta
+      name="keywords"
+      content="memory test, short-term memory test, working memory test, number memory test, sequence memory, visual pattern memory, word memory, card matching pairs, daily memory challenge"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://memory-test-online-free.vercel.app/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Memory Test" />
+    <meta property="og:url" content="https://memory-test-online-free.vercel.app/" />
+    <meta property="og:title" content="Memory Test — Test Your Short-Term Memory Online Free" />
+    <meta
+      property="og:description"
+      content="Free interactive short-term and working memory tests including number, sequence, word, visual pattern, and card matching pairs with score history tracking."
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Memory Test — Test Your Short-Term Memory Online Free" />
+    <meta
+      name="twitter:description"
+      content="Free interactive memory tests: number recall, sequence grid, word recognition, visual pattern, and card matching with daily challenges and percentile scores."
+    />
+
+    <!-- Fonts: Plus Jakarta Sans (Display), DM Sans (Body), IBM Plex Mono (Tabular Numerals) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent dark-mode flash on load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mt_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data: WebApplication + FAQPage -->
+    <script type="application/ld+json" id="ld-webapp">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Memory Test — Test Your Short-Term Memory Online Free",
+        "alternateName": "Memory Test",
+        "url": "https://memory-test-online-free.vercel.app/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Runs locally in browser.",
+        "description": "Measure short-term and working memory across five free tests: number memory, sequence memory, word memory, visual pattern memory, and card matching pairs.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json" id="ld-faq">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a good score on a short-term memory test?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most adults recall 6 to 8 digits on a forward number memory test and 5 to 7 tiles on a spatial sequence grid. Reaching 9 digits or level 8 in sequence memory typically places you above the 75th percentile."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do these free memory tests work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each test runs entirely in your browser with no account or backend required. Difficulty scales up after every successful round, you receive three lives per run, and scores are saved locally in your browser localStorage for progress charts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I improve my short-term memory with practice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Strategies like chunking digits into groups of three, rehearsing sequences verbally or spatially, getting 7 to 9 hours of sleep, and staying physically active measurably boost recall performance on memory tests."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my memory test scores private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All test results, history charts, daily streaks, and preferences are stored solely in your device localStorage. No personal scores are transmitted to any server."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#0b1120] dark:text-slate-100 antialiased selection:bg-sky-200 selection:text-slate-900 dark:selection:bg-sky-800 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

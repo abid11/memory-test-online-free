@@ -1,0 +1,6 @@
+{
+  "name": "Memory Test — Test Your Short-Term Memory Online Free",
+  "description": "Free interactive memory test suite with number memory, sequence memory, word memory, visual pattern memory, card matching pairs, daily challenges, score history charts, and 10 cognitive science guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
